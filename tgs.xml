@@ -10,8 +10,11 @@
   <programme start="20261204080000 +0100" stop="20261204080500 +0100" channel="tgs.gds.it">
     <title lang="it">OROSCOPO</title>
   </programme>
-  <programme start="20261204080500 +0100" stop="20261204103000 +0100" channel="tgs.gds.it">
+  <programme start="20261204080500 +0100" stop="20261204093000 +0100" channel="tgs.gds.it">
     <title lang="it">SPECIALE WEEKEND</title>
+  </programme>
+  <programme start="20261204093000 +0100" stop="20261204103000 +0100" channel="tgs.gds.it">
+    <title lang="it">SPECIALE SHOPPING</title>
   </programme>
   <programme start="20261204103000 +0100" stop="20261204113000 +0100" channel="tgs.gds.it">
     <title lang="it">RACCONTAMI</title>
@@ -43,10 +46,7 @@
   <programme start="20261204195000 +0100" stop="20261204202000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO II EDIZIONE</title>
   </programme>
-  <programme start="20261204202000 +0100" stop="20261204210000 +0100" channel="tgs.gds.it">
-    <title lang="it">NOTIZIARIO II EDIZIONE</title>
-  </programme>
-  <programme start="20261204210000 +0100" stop="20261204213000 +0100" channel="tgs.gds.it">
+  <programme start="20261204202000 +0100" stop="20261204213000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO II EDIZIONE</title>
   </programme>
   <programme start="20261204213000 +0100" stop="20261204223000 +0100" channel="tgs.gds.it">
