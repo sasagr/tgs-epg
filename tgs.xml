@@ -4,60 +4,6 @@
   <channel id="tgs.gds.it">
     <display-name>TGS</display-name>
   </channel>
-  <programme start="20261204031000 +0100" stop="20261204080000 +0100" channel="tgs.gds.it">
-    <title lang="it">ALLAKATALLA</title>
-  </programme>
-  <programme start="20261204080000 +0100" stop="20261204080500 +0100" channel="tgs.gds.it">
-    <title lang="it">OROSCOPO</title>
-  </programme>
-  <programme start="20261204080500 +0100" stop="20261204093000 +0100" channel="tgs.gds.it">
-    <title lang="it">SPECIALE WEEKEND</title>
-  </programme>
-  <programme start="20261204093000 +0100" stop="20261204103000 +0100" channel="tgs.gds.it">
-    <title lang="it">SPECIALE SHOPPING</title>
-  </programme>
-  <programme start="20261204103000 +0100" stop="20261204113000 +0100" channel="tgs.gds.it">
-    <title lang="it">RACCONTAMI</title>
-  </programme>
-  <programme start="20261204113000 +0100" stop="20261204135000 +0100" channel="tgs.gds.it">
-    <title lang="it">ALLAKATALLA</title>
-  </programme>
-  <programme start="20261204135000 +0100" stop="20261204142500 +0100" channel="tgs.gds.it">
-    <title lang="it">NOTIZIARIO I EDIZIONE</title>
-  </programme>
-  <programme start="20261204142500 +0100" stop="20261204150000 +0100" channel="tgs.gds.it">
-    <title lang="it">NOTIZIARIO I EDIZIONE</title>
-  </programme>
-  <programme start="20261204150000 +0100" stop="20261204153000 +0100" channel="tgs.gds.it">
-    <title lang="it">NOTIZIARIO I EDIZIONE</title>
-  </programme>
-  <programme start="20261204153000 +0100" stop="20261204184000 +0100" channel="tgs.gds.it">
-    <title lang="it">Le Avventure del signor Litterio e del signor La Rosa</title>
-  </programme>
-  <programme start="20261204184000 +0100" stop="20261204190000 +0100" channel="tgs.gds.it">
-    <title lang="it">VISTA COLORI</title>
-  </programme>
-  <programme start="20261204190000 +0100" stop="20261204191000 +0100" channel="tgs.gds.it">
-    <title lang="it">TG ECONOMIA</title>
-  </programme>
-  <programme start="20261204191000 +0100" stop="20261204195000 +0100" channel="tgs.gds.it">
-    <title lang="it">TG MONTECITORIO</title>
-  </programme>
-  <programme start="20261204195000 +0100" stop="20261204202000 +0100" channel="tgs.gds.it">
-    <title lang="it">NOTIZIARIO II EDIZIONE</title>
-  </programme>
-  <programme start="20261204202000 +0100" stop="20261204213000 +0100" channel="tgs.gds.it">
-    <title lang="it">NOTIZIARIO II EDIZIONE</title>
-  </programme>
-  <programme start="20261204213000 +0100" stop="20261204223000 +0100" channel="tgs.gds.it">
-    <title lang="it">MA NON FINISCE QUA</title>
-  </programme>
-  <programme start="20261204223000 +0100" stop="20261204233000 +0100" channel="tgs.gds.it">
-    <title lang="it">ALLAKATALLA</title>
-  </programme>
-  <programme start="20261204233000 +0100" stop="20261205080000 +0100" channel="tgs.gds.it">
-    <title lang="it">NOTIZIARIO II EDIZIONE</title>
-  </programme>
   <programme start="20261205080000 +0100" stop="20261205080500 +0100" channel="tgs.gds.it">
     <title lang="it">OROSCOPO</title>
   </programme>
@@ -358,7 +304,64 @@
   <programme start="20261210224000 +0100" stop="20261210234500 +0100" channel="tgs.gds.it">
     <title lang="it">ALLAKATALLA #CUTUTTUUCORI</title>
   </programme>
-  <programme start="20261210234500 +0100" stop="20261211004500 +0100" channel="tgs.gds.it">
+  <programme start="20261210234500 +0100" stop="20261211031000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO II Edizione</title>
+  </programme>
+  <programme start="20261211031000 +0100" stop="20261211080000 +0100" channel="tgs.gds.it">
+    <title lang="it">ALLAKATALLA</title>
+  </programme>
+  <programme start="20261211080000 +0100" stop="20261211080500 +0100" channel="tgs.gds.it">
+    <title lang="it">OROSCOPO</title>
+  </programme>
+  <programme start="20261211080500 +0100" stop="20261211093000 +0100" channel="tgs.gds.it">
+    <title lang="it">SPECIALE WEEKEND</title>
+  </programme>
+  <programme start="20261211093000 +0100" stop="20261211103000 +0100" channel="tgs.gds.it">
+    <title lang="it">SPECIALE SHOPPING</title>
+  </programme>
+  <programme start="20261211103000 +0100" stop="20261211113000 +0100" channel="tgs.gds.it">
+    <title lang="it">RACCONTAMI</title>
+  </programme>
+  <programme start="20261211113000 +0100" stop="20261211135000 +0100" channel="tgs.gds.it">
+    <title lang="it">ALLAKATALLA</title>
+  </programme>
+  <programme start="20261211135000 +0100" stop="20261211142500 +0100" channel="tgs.gds.it">
+    <title lang="it">NOTIZIARIO I EDIZIONE</title>
+  </programme>
+  <programme start="20261211142500 +0100" stop="20261211150000 +0100" channel="tgs.gds.it">
+    <title lang="it">NOTIZIARIO I EDIZIONE</title>
+  </programme>
+  <programme start="20261211150000 +0100" stop="20261211153000 +0100" channel="tgs.gds.it">
+    <title lang="it">NOTIZIARIO I EDIZIONE</title>
+  </programme>
+  <programme start="20261211153000 +0100" stop="20261211184000 +0100" channel="tgs.gds.it">
+    <title lang="it">Le Avventure del signor Litterio e del signor La Rosa</title>
+  </programme>
+  <programme start="20261211184000 +0100" stop="20261211190000 +0100" channel="tgs.gds.it">
+    <title lang="it">VISTA COLORI</title>
+  </programme>
+  <programme start="20261211190000 +0100" stop="20261211191000 +0100" channel="tgs.gds.it">
+    <title lang="it">TG ECONOMIA</title>
+  </programme>
+  <programme start="20261211191000 +0100" stop="20261211195000 +0100" channel="tgs.gds.it">
+    <title lang="it">TG MONTECITORIO</title>
+  </programme>
+  <programme start="20261211195000 +0100" stop="20261211202000 +0100" channel="tgs.gds.it">
+    <title lang="it">NOTIZIARIO II EDIZIONE</title>
+  </programme>
+  <programme start="20261211202000 +0100" stop="20261211210000 +0100" channel="tgs.gds.it">
+    <title lang="it">NOTIZIARIO II EDIZIONE</title>
+  </programme>
+  <programme start="20261211210000 +0100" stop="20261211213000 +0100" channel="tgs.gds.it">
+    <title lang="it">NOTIZIARIO II EDIZIONE</title>
+  </programme>
+  <programme start="20261211213000 +0100" stop="20261211223000 +0100" channel="tgs.gds.it">
+    <title lang="it">MA NON FINISCE QUA</title>
+  </programme>
+  <programme start="20261211223000 +0100" stop="20261211233000 +0100" channel="tgs.gds.it">
+    <title lang="it">ALLAKATALLA</title>
+  </programme>
+  <programme start="20261211233000 +0100" stop="20261212003000 +0100" channel="tgs.gds.it">
+    <title lang="it">NOTIZIARIO II EDIZIONE</title>
   </programme>
 </tv>
