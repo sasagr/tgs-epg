@@ -28,11 +28,8 @@
   <programme start="20261206135000 +0100" stop="20261206143000 +0100" channel="tgs.gds.it">
     <title lang="it">TGS SETTE</title>
   </programme>
-  <programme start="20261206143000 +0100" stop="20261206154000 +0100" channel="tgs.gds.it">
+  <programme start="20261206143000 +0100" stop="20261206180000 +0100" channel="tgs.gds.it">
     <title lang="it">TGS SETTE</title>
-  </programme>
-  <programme start="20261206154000 +0100" stop="20261206180000 +0100" channel="tgs.gds.it">
-    <title lang="it">SPECIALE SHOPPING</title>
   </programme>
   <programme start="20261206180000 +0100" stop="20261206195000 +0100" channel="tgs.gds.it">
     <title lang="it">PILLOLE DI CAPODANNO 2023</title>
