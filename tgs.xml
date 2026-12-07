@@ -28,11 +28,8 @@
   <programme start="20261207153000 +0100" stop="20261207175000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO I edizione</title>
   </programme>
-  <programme start="20261207175000 +0100" stop="20261207180000 +0100" channel="tgs.gds.it">
+  <programme start="20261207175000 +0100" stop="20261207202500 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO I edizione</title>
-  </programme>
-  <programme start="20261207180000 +0100" stop="20261207202500 +0100" channel="tgs.gds.it">
-    <title lang="it">Tg Economia</title>
   </programme>
   <programme start="20261207202500 +0100" stop="20261207210000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO II edizione</title>
