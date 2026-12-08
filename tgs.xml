@@ -34,11 +34,8 @@
   <programme start="20261208175000 +0100" stop="20261208180000 +0100" channel="tgs.gds.it">
     <title lang="it">SORSI DI BENESSERE</title>
   </programme>
-  <programme start="20261208180000 +0100" stop="20261208181000 +0100" channel="tgs.gds.it">
+  <programme start="20261208180000 +0100" stop="20261208193000 +0100" channel="tgs.gds.it">
     <title lang="it">TG EUROPA</title>
-  </programme>
-  <programme start="20261208181000 +0100" stop="20261208193000 +0100" channel="tgs.gds.it">
-    <title lang="it">SPECIALE FALCONE</title>
   </programme>
   <programme start="20261208193000 +0100" stop="20261208202000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO II EDIZIONE</title>
