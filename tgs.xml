@@ -37,11 +37,8 @@
   <programme start="20261215180000 +0100" stop="20261215181000 +0100" channel="tgs.gds.it">
     <title lang="it">TG EUROPA</title>
   </programme>
-  <programme start="20261215181000 +0100" stop="20261215193000 +0100" channel="tgs.gds.it">
+  <programme start="20261215181000 +0100" stop="20261215202000 +0100" channel="tgs.gds.it">
     <title lang="it">SPECIALE FALCONE</title>
-  </programme>
-  <programme start="20261215193000 +0100" stop="20261215202000 +0100" channel="tgs.gds.it">
-    <title lang="it">NOTIZIARIO II EDIZIONE</title>
   </programme>
   <programme start="20261215202000 +0100" stop="20261215211500 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO II EDIZIONE</title>
