@@ -19,8 +19,11 @@
   <programme start="20261216093000 +0100" stop="20261216103000 +0100" channel="tgs.gds.it">
     <title lang="it">SPECIALE SHOPPING</title>
   </programme>
-  <programme start="20261216103000 +0100" stop="20261216135000 +0100" channel="tgs.gds.it">
+  <programme start="20261216103000 +0100" stop="20261216113000 +0100" channel="tgs.gds.it">
     <title lang="it">RACCONTAMI</title>
+  </programme>
+  <programme start="20261216113000 +0100" stop="20261216135000 +0100" channel="tgs.gds.it">
+    <title lang="it">ALLAKATALLA #CUTUTTUUCORI</title>
   </programme>
   <programme start="20261216135000 +0100" stop="20261216142500 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO I edizione</title>
@@ -46,11 +49,8 @@
   <programme start="20261216202000 +0100" stop="20261216210000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO II edizione</title>
   </programme>
-  <programme start="20261216210000 +0100" stop="20261216213000 +0100" channel="tgs.gds.it">
+  <programme start="20261216210000 +0100" stop="20261216223000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO II edizione</title>
-  </programme>
-  <programme start="20261216213000 +0100" stop="20261216223000 +0100" channel="tgs.gds.it">
-    <title lang="it">Ma non finisce qua</title>
   </programme>
   <programme start="20261216223000 +0100" stop="20261216234000 +0100" channel="tgs.gds.it">
     <title lang="it">ALLAKATALLA #CUTUTTUUCORI</title>
