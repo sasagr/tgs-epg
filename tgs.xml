@@ -13,17 +13,17 @@
   <programme start="20261219093000 +0100" stop="20261219103000 +0100" channel="tgs.gds.it">
     <title lang="it">SPECIALE SHOPPING</title>
   </programme>
-  <programme start="20261219103000 +0100" stop="20261219135000 +0100" channel="tgs.gds.it">
+  <programme start="20261219103000 +0100" stop="20261219120000 +0100" channel="tgs.gds.it">
     <title lang="it">Ma non finisce qua</title>
+  </programme>
+  <programme start="20261219120000 +0100" stop="20261219135000 +0100" channel="tgs.gds.it">
+    <title lang="it">VISTA COLORI</title>
   </programme>
   <programme start="20261219135000 +0100" stop="20261219163000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO I EDIZIONE</title>
   </programme>
-  <programme start="20261219163000 +0100" stop="20261219170500 +0100" channel="tgs.gds.it">
+  <programme start="20261219163000 +0100" stop="20261219173500 +0100" channel="tgs.gds.it">
     <title lang="it">SPECIALE SHOPPING</title>
-  </programme>
-  <programme start="20261219170500 +0100" stop="20261219173500 +0100" channel="tgs.gds.it">
-    <title lang="it">NOTIZIARIO II EDIZIONE</title>
   </programme>
   <programme start="20261219173500 +0100" stop="20261219180000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO I EDIZIONE</title>
