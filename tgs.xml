@@ -28,8 +28,11 @@
   <programme start="20261220135000 +0100" stop="20261220143000 +0100" channel="tgs.gds.it">
     <title lang="it">TGS SETTE</title>
   </programme>
-  <programme start="20261220143000 +0100" stop="20261220180000 +0100" channel="tgs.gds.it">
+  <programme start="20261220143000 +0100" stop="20261220154000 +0100" channel="tgs.gds.it">
     <title lang="it">TGS SETTE</title>
+  </programme>
+  <programme start="20261220154000 +0100" stop="20261220180000 +0100" channel="tgs.gds.it">
+    <title lang="it">SPECIALE SHOPPING</title>
   </programme>
   <programme start="20261220180000 +0100" stop="20261220195000 +0100" channel="tgs.gds.it">
     <title lang="it">PILLOLE DI CAPODANNO 2023</title>
@@ -37,11 +40,8 @@
   <programme start="20261220195000 +0100" stop="20261220202500 +0100" channel="tgs.gds.it">
     <title lang="it">TGS SETTE</title>
   </programme>
-  <programme start="20261220202500 +0100" stop="20261220213000 +0100" channel="tgs.gds.it">
+  <programme start="20261220202500 +0100" stop="20261220233000 +0100" channel="tgs.gds.it">
     <title lang="it">TGS SETTE</title>
-  </programme>
-  <programme start="20261220213000 +0100" stop="20261220233000 +0100" channel="tgs.gds.it">
-    <title lang="it">LE AVVENTURE DEL SIGNOR LITTERIO E DEL SIGNOR LA ROSA</title>
   </programme>
   <programme start="20261220233000 +0100" stop="20261221080000 +0100" channel="tgs.gds.it">
     <title lang="it">TGS SETTE</title>
