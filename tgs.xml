@@ -13,8 +13,11 @@
   <programme start="20261220093000 +0100" stop="20261220103000 +0100" channel="tgs.gds.it">
     <title lang="it">SPECIALE SHOPPING</title>
   </programme>
-  <programme start="20261220103000 +0100" stop="20261220125000 +0100" channel="tgs.gds.it">
+  <programme start="20261220103000 +0100" stop="20261220110000 +0100" channel="tgs.gds.it">
     <title lang="it">PILLOLE DI CAPODANNO 2023</title>
+  </programme>
+  <programme start="20261220110000 +0100" stop="20261220125000 +0100" channel="tgs.gds.it">
+    <title lang="it">MA NON FINISCE QUA</title>
   </programme>
   <programme start="20261220125000 +0100" stop="20261220132000 +0100" channel="tgs.gds.it">
     <title lang="it">TGS SETTE</title>
@@ -25,11 +28,8 @@
   <programme start="20261220135000 +0100" stop="20261220143000 +0100" channel="tgs.gds.it">
     <title lang="it">TGS SETTE</title>
   </programme>
-  <programme start="20261220143000 +0100" stop="20261220154000 +0100" channel="tgs.gds.it">
+  <programme start="20261220143000 +0100" stop="20261220180000 +0100" channel="tgs.gds.it">
     <title lang="it">TGS SETTE</title>
-  </programme>
-  <programme start="20261220154000 +0100" stop="20261220180000 +0100" channel="tgs.gds.it">
-    <title lang="it">SPECIALE SHOPPING</title>
   </programme>
   <programme start="20261220180000 +0100" stop="20261220195000 +0100" channel="tgs.gds.it">
     <title lang="it">PILLOLE DI CAPODANNO 2023</title>
