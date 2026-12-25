@@ -4,6 +4,9 @@
   <channel id="tgs.gds.it">
     <display-name>TGS</display-name>
   </channel>
+  <programme start="20261225031000 +0100" stop="20261225080000 +0100" channel="tgs.gds.it">
+    <title lang="it">ALLAKATALLA</title>
+  </programme>
   <programme start="20261225080000 +0100" stop="20261225080500 +0100" channel="tgs.gds.it">
     <title lang="it">OROSCOPO</title>
   </programme>
@@ -16,11 +19,8 @@
   <programme start="20261225103000 +0100" stop="20261225113000 +0100" channel="tgs.gds.it">
     <title lang="it">RACCONTAMI</title>
   </programme>
-  <programme start="20261225113000 +0100" stop="20261225135000 +0100" channel="tgs.gds.it">
+  <programme start="20261225113000 +0100" stop="20261225142500 +0100" channel="tgs.gds.it">
     <title lang="it">ALLAKATALLA</title>
-  </programme>
-  <programme start="20261225135000 +0100" stop="20261225142500 +0100" channel="tgs.gds.it">
-    <title lang="it">NOTIZIARIO I EDIZIONE</title>
   </programme>
   <programme start="20261225142500 +0100" stop="20261225150000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO I EDIZIONE</title>
