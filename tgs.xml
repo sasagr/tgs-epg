@@ -13,8 +13,11 @@
   <programme start="20261226093000 +0100" stop="20261226103000 +0100" channel="tgs.gds.it">
     <title lang="it">SPECIALE SHOPPING</title>
   </programme>
-  <programme start="20261226103000 +0100" stop="20261226135000 +0100" channel="tgs.gds.it">
+  <programme start="20261226103000 +0100" stop="20261226120000 +0100" channel="tgs.gds.it">
     <title lang="it">Ma non finisce qua</title>
+  </programme>
+  <programme start="20261226120000 +0100" stop="20261226135000 +0100" channel="tgs.gds.it">
+    <title lang="it">VISTA COLORI</title>
   </programme>
   <programme start="20261226135000 +0100" stop="20261226163000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO I EDIZIONE</title>
@@ -37,11 +40,8 @@
   <programme start="20261226202500 +0100" stop="20261226210000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO II EDIZIONE</title>
   </programme>
-  <programme start="20261226210000 +0100" stop="20261226213000 +0100" channel="tgs.gds.it">
+  <programme start="20261226210000 +0100" stop="20261226234500 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO II EDIZIONE</title>
-  </programme>
-  <programme start="20261226213000 +0100" stop="20261226234500 +0100" channel="tgs.gds.it">
-    <title lang="it">MA NON FINISCE QUA</title>
   </programme>
   <programme start="20261226234500 +0100" stop="20261227080000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO II EDIZIONE</title>
