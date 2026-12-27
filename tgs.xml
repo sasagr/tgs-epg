@@ -19,8 +19,11 @@
   <programme start="20261227110000 +0100" stop="20261227125000 +0100" channel="tgs.gds.it">
     <title lang="it">MA NON FINISCE QUA</title>
   </programme>
-  <programme start="20261227125000 +0100" stop="20261227135000 +0100" channel="tgs.gds.it">
+  <programme start="20261227125000 +0100" stop="20261227132000 +0100" channel="tgs.gds.it">
     <title lang="it">TGS SETTE</title>
+  </programme>
+  <programme start="20261227132000 +0100" stop="20261227135000 +0100" channel="tgs.gds.it">
+    <title lang="it">MA NON FINISCE QUA</title>
   </programme>
   <programme start="20261227135000 +0100" stop="20261227143000 +0100" channel="tgs.gds.it">
     <title lang="it">TGS SETTE</title>
@@ -37,11 +40,8 @@
   <programme start="20261227195000 +0100" stop="20261227202500 +0100" channel="tgs.gds.it">
     <title lang="it">TGS SETTE</title>
   </programme>
-  <programme start="20261227202500 +0100" stop="20261227213000 +0100" channel="tgs.gds.it">
+  <programme start="20261227202500 +0100" stop="20261227233000 +0100" channel="tgs.gds.it">
     <title lang="it">TGS SETTE</title>
-  </programme>
-  <programme start="20261227213000 +0100" stop="20261227233000 +0100" channel="tgs.gds.it">
-    <title lang="it">LE AVVENTURE DEL SIGNOR LITTERIO E DEL SIGNOR LA ROSA</title>
   </programme>
   <programme start="20261227233000 +0100" stop="20261228080000 +0100" channel="tgs.gds.it">
     <title lang="it">TGS SETTE</title>
