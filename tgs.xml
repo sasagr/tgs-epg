@@ -22,7 +22,10 @@
   <programme start="20261229135000 +0100" stop="20261229142500 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO I EDIZIONE</title>
   </programme>
-  <programme start="20261229142500 +0100" stop="20261229153000 +0100" channel="tgs.gds.it">
+  <programme start="20261229142500 +0100" stop="20261229150000 +0100" channel="tgs.gds.it">
+    <title lang="it">NOTIZIARIO I EDIZIONE</title>
+  </programme>
+  <programme start="20261229150000 +0100" stop="20261229153000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO I EDIZIONE</title>
   </programme>
   <programme start="20261229153000 +0100" stop="20261229175000 +0100" channel="tgs.gds.it">
@@ -46,11 +49,8 @@
   <programme start="20261229211500 +0100" stop="20261229220000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO II EDIZIONE</title>
   </programme>
-  <programme start="20261229220000 +0100" stop="20261229230000 +0100" channel="tgs.gds.it">
+  <programme start="20261229220000 +0100" stop="20261230000000 +0100" channel="tgs.gds.it">
     <title lang="it">LE AVVENTURE DEL SIGNOR LITTERIO E DEL SIGNOR LA ROSA</title>
-  </programme>
-  <programme start="20261229230000 +0100" stop="20261230000000 +0100" channel="tgs.gds.it">
-    <title lang="it">ALLAKATALLA #CUTUTTUUCORI</title>
   </programme>
   <programme start="20261230000000 +0100" stop="20261230005000 +0100" channel="tgs.gds.it">
     <title lang="it">NOTIZIARIO II edizione</title>
